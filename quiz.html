@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Career Suggestion Quiz</title>
+        <link rel="stylesheet" href="quiz.css">
+
+        <script
+            src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    </head>
+    <body>
+
+        <!--  NAVBAR -->
+        <header class="navbar">
+            <div class="logo">Student Companion</div>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a class="active" href="quiz.html">Career Quiz</a></li>
+                    <li><a href="#">Resources</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!--  QUIZ SECTION -->
+        <section class="quiz-container">
+            <h1>🎯 Career Suggestion Quiz</h1>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+            <div id="quiz-box"></div>
+
+            <button id="next-btn" class="btn">Next</button>
+            <div id="loading" class="loading" style="display:none;">
+                <div class="spinner"></div>
+                <p>Analyzing your answers... Please wait</p>
+            </div>
+
+            <!--  RESULT & REPORT -->
+            <div id="result" class="result"></div>
+            <button id="download-btn" class="btn" style="display:none;">Download
+                PDF Report</button>
+        </section>
+
+        <script src="quiz.js"></script>
+    </body>
+</html>
